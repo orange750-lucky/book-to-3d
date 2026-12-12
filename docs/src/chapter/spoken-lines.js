@@ -1,0 +1,33 @@
+// Conversational adaptations; these are not recordings or verbatim quotations.
+export const spoken={
+ phone:"Hello, this is Mark, from Facebook. I'm heading to Lake Tahoe for NIPS. Would you like to meet up?",
+ phoneQuestion:"We've been following your work on image recognition. I'd love to hear what you're working on.",
+ travel:"Well, that was unexpected. I'd better book a flight and find somewhere to stay.",
+ suite:"Wait, Yann is here too? I didn't realize Facebook was already putting a team together.",
+ pitch:"Thanks for coming. We think AI is going to be a big part of Facebook's future. We'd love you to join us.",
+ lecunHint:"For me, it really comes down to doing good research and sharing it with the community.",
+ schrep:"So, what do you think? Would you like to join the team, or keep working on your startup?",
+ madbits:"I'm going to stick with Madbits. We've put a lot into it, and I want to see where it goes.",
+ alternate:"I'd like to give FAIR a try. Let's talk about what I could work on.",
+ toParty:"Thanks for the conversation. There's a gathering downstairs tonight. Come by and meet everyone.",
+ party:"Thanks for coming, everyone. We're opening an AI research lab in Manhattan. We're calling it FAIR.",
+ toast:"It's wonderful to bring this work to New York. Here's to Mark, Schrep, and the team!",
+ origins:"How did this all come together? Let's take a look at what happened before tonight.",
+ deepmind:"Facebook tried to buy DeepMind, but the two sides couldn't agree on how the technology should be overseen.",
+ ethics:"It wasn't just about money. DeepMind wanted an independent ethics board, and that became a real sticking point.",
+ ranzato:"Getting the first researchers on board was tough. Why join a lab that didn't exist yet? Ranzato helped break that cycle.",
+ desk:"Zuckerberg promised room for long-term research and put Ranzato's desk right beside his own. That sent a pretty clear message.",
+ nips:"When Ranzato mentioned NIPS, Mark wanted to come along. They arranged a talk so it wouldn't just be a surprise visit.",
+ dinner:"Over dinner, Yann and Mark talked about where AI could go. But the big question was whether the research could stay open.",
+ openness:"If we share what we learn, other people can build on it. And we can build on their work too.",
+ aquarium:"I've got two conditions. I'm staying in New York, and I'm keeping my job at NYU.",
+ conditionsCorrection:"Actually, Yann wanted to stay in New York and keep his university job. Mark agreed to both.",
+ agreement:"With Yann and Rob Fergus on board, the team was taking shape. After the party, Mark announced the lab at the conference.",
+ hinton:"Hinton had already shown that working in industry didn't have to mean leaving a university behind.",
+ microsoft:"Microsoft had talented people, but limited computing resources and awkward tools made the work harder than it needed to be.",
+ talent:"Some researchers moved to Facebook, and others to Google. Better tools and an open research culture made a difference.",
+ cost:"The competition was getting expensive. A great researcher could bring in not just new ideas, but other great researchers too.",
+ baidu:"And then another player stepped in. Andrew Ng would lead labs in Silicon Valley and Beijing for Baidu.",
+ ending:"That's where this chapter leaves us. More labs, more competition, and a lot of people deciding where to go next."
+};
+export function spokenReply(q){if(/伦理|ethic|deepmind/i.test(q))return "The disagreement wasn't just about the price. Independent oversight really mattered to DeepMind.";if(/纽约|NYU|new york|条件/i.test(q))return "Yann wanted to stay in New York and keep his NYU job. Mark said yes to both.";if(/微软|windows|linux/i.test(q))return "The tools mattered. Getting Linux research software to work on Windows took time away from research.";if(/开放|研究|open|research/i.test(q))return "Sharing research makes it easier to learn from each other. It also helps attract people to the lab.";return "That's an interesting question. What would you like to know about the research or the team?"}

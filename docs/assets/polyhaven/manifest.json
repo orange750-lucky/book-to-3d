@@ -1,0 +1,124 @@
+[
+  {
+    "id": "Chandelier_01",
+    "source": "https://polyhaven.com/a/Chandelier_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "resolution": "1k",
+    "files": {
+      "textures/Chandelier_01_nor_gl_1k.jpg": {
+        "md5": "47c244d75230b364e8de93ceca7a7a7e",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Chandelier_01/Chandelier_01_nor_gl_1k.jpg"
+      },
+      "Chandelier_01.bin": {
+        "md5": "bb72e9fd9d5c2b25c307130807598dc8",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Chandelier_01/Chandelier_01.bin"
+      },
+      "textures/Chandelier_01_arm_1k.jpg": {
+        "md5": "631b971946bbfbbb420104eb86dc9082",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Chandelier_01/Chandelier_01_arm_1k.jpg"
+      },
+      "textures/Chandelier_01_diff_1k.jpg": {
+        "md5": "361990948d40e7dc4f252ffc66702c6f",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Chandelier_01/Chandelier_01_diff_1k.jpg"
+      },
+      "Chandelier_01_1k.gltf": {
+        "md5": "4750f709fd968452ffefd3315e13818f",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Chandelier_01/Chandelier_01_1k.gltf"
+      }
+    }
+  },
+  {
+    "id": "brass_goblets",
+    "source": "https://polyhaven.com/a/brass_goblets",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "authors": {
+      "Tina": "All"
+    },
+    "resolution": "1k",
+    "files": {
+      "textures/brass_goblet_03_nor_gl_1k.jpg": {
+        "md5": "6f2a231d3514d414d60abcba0d9250f6",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_03_nor_gl_1k.jpg"
+      },
+      "textures/brass_goblet_01_arm_1k.jpg": {
+        "md5": "c9bdf5da73aef25e691da7a35e788873",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_01_arm_1k.jpg"
+      },
+      "textures/brass_goblet_01_nor_gl_1k.jpg": {
+        "md5": "3089d0223399a4c52e8dabc046c09d57",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_01_nor_gl_1k.jpg"
+      },
+      "textures/brass_goblet_02_diff_1k.jpg": {
+        "md5": "5eadfe540b3eab26739ba84f61b95fc7",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_02_diff_1k.jpg"
+      },
+      "brass_goblets.bin": {
+        "md5": "56e8be5f54fa2f3567abc1ea7d0f3fbc",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/brass_goblets/brass_goblets.bin"
+      },
+      "textures/brass_goblet_01_diff_1k.jpg": {
+        "md5": "0d4d1e7376965e48539a1fc27b17e1cd",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_01_diff_1k.jpg"
+      },
+      "textures/brass_goblet_03_arm_1k.jpg": {
+        "md5": "28de0acc731a5acf1c07b505a753c3f6",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_03_arm_1k.jpg"
+      },
+      "textures/brass_goblet_02_arm_1k.jpg": {
+        "md5": "253f069532a05cb23540fa3cf1b84866",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_02_arm_1k.jpg"
+      },
+      "textures/brass_goblet_02_nor_gl_1k.jpg": {
+        "md5": "96d50a779c628ac10a1ac50eb5a52a3c",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_02_nor_gl_1k.jpg"
+      },
+      "textures/brass_goblet_03_diff_1k.jpg": {
+        "md5": "ea621239d3e707d4fdbfd0f0c1266d71",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_goblets/brass_goblet_03_diff_1k.jpg"
+      },
+      "brass_goblets_1k.gltf": {
+        "md5": "9e76131d099b3dcdadb82c1d2d8bd536",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/brass_goblets/brass_goblets_1k.gltf"
+      }
+    }
+  },
+  {
+    "id": "tea_set_01",
+    "source": "https://polyhaven.com/a/tea_set_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "authors": {
+      "James Ray Cock": "texturing",
+      "Rico Cilliers": "modeling",
+      "Jurita Burger": "graphic design"
+    },
+    "resolution": "1k",
+    "files": {
+      "tea_set_01.bin": {
+        "md5": "9f26672d452e5d155da484951b6277ae",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tea_set_01/tea_set_01.bin"
+      },
+      "textures/tea_set_01_nor_gl_1k.jpg": {
+        "md5": "5618e35b021585a23b2e2f04faa92f9b",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tea_set_01/tea_set_01_nor_gl_1k.jpg"
+      },
+      "textures/tea_set_01_diff_1k.jpg": {
+        "md5": "e6a77ef283da8541a67cddc2ff698830",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tea_set_01/tea_set_01_diff_1k.jpg"
+      },
+      "textures/tea_set_01_arm_1k.jpg": {
+        "md5": "119115b0c556d85ec257f480b0dc58a6",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tea_set_01/tea_set_01_arm_1k.jpg"
+      },
+      "tea_set_01_1k.gltf": {
+        "md5": "157b3a5ace1f2dfd4419789ff4180c59",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tea_set_01/tea_set_01_1k.gltf"
+      }
+    }
+  }
+]
